@@ -1163,11 +1163,11 @@
     ... (19 toplam)
 
   [Kredi Kartları ve Banka Kartları - Kredi Kartları - Taksitlendirme Erteleme Faizi]
-    - Hesap Özeti Borcu 30.000 TL Altında Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4,5, 6, 9, 10,11, 12 Ay)
+    - Hesap Özeti Borcu 30.000 TL Altında Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4, 5, 6, 9, 10, 11, 12 Ay)
     - Hesap Özeti Borcu 30.000 TL Altında Olan Kredi Kartları İçin Peşin İşlemlerin Ertelenmesi  (1, 2, 3 Ay)
-    - Hesap Özeti Borcu 30.000 TL ve 180.000 TL Arasında Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4,5, 6, 9, 10,11, 12 Ay)
+    - Hesap Özeti Borcu 30.000 TL ve 180.000 TL Arasında Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4, 5, 6, 9, 10, 11, 12 Ay)
     - Hesap Özeti Borcu 30.000 TL ve 180.000 TL Arasında Olan Kredi Kartları İçin Peşin İşlemlerin Ertelenmesi  (1, 2, 3 Ay)
-    - Hesap Özeti Borcu 180.000 TL Üzerinde Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4,5, 6, 9, 10,11, 12 Ay)
+    - Hesap Özeti Borcu 180.000 TL Üzerinde Olan Kredi Kartları İçin Peşin İşlemlerin Taksitlendirilmesi  (3, 4, 5, 6, 9, 10, 11, 12 Ay)
     ... (6 toplam)
 
   [Kredi Kartları ve Banka Kartları - Kredi Kartları - Taksitlendirme-Erteleme Faizi (KKTC)]
