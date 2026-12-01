@@ -256,6 +256,7 @@
 
   [İhtiyaç Kredileri - Avans Hesap]
     - Faiz Oranı
+    - Ekstre Ücreti
 
   [Taşıt Kredileri - 12 ay vadeli 10.000TL tutarlı 0 KM Taşıt Kredisi (0 KM Bankamızdan Kaskosuz Araç)]
     - Rehin Ücreti
