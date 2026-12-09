@@ -425,7 +425,7 @@
     - Miles&Smiles Gold
     - Miles&Smiles Gold-Ek Kart
     - Miles&Smiles Platinum
-    ... (30 toplam)
+    ... (15 toplam)
 
   [Money Bonus]
     - Money Bonus
@@ -481,10 +481,10 @@
     - Otomatik Fatura Ödemeleri
 
   [POS Ücretleri]
-    - POS yazılım/donanım/bakım ücreti-Fiziki POS
-    - POS yazılım/donanım/bakım ücreti-Fiziki POS-e-Faturalı Cihaz
-    - POS yazılım/donanım/bakım ücreti-Sanal POS
-    - Kayıp/hasarlı pos ve aksesuar bedeli
+    - Fiziki POS Ücreti (GPRS, ÖKC, Sabit POS)
+    - Fiziki POS Ücreti (e-Faturalı Cihaz)
+    - Sanal POS Ücreti
+    - Kayıp/Hasarlı POS ve Aksesuar Bedeli
 
   [Üye İşyeri Ücretleri]
     - 2 Taksit
