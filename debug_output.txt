@@ -2008,7 +2008,7 @@
     - Kredi Kartı Yıllık Ücreti | World Gold
     - Kredi Kartı Yıllık Ücreti | World Platinum
     - Kredi Kartı Yıllık Ücreti | Crystal
-    ... (32 toplam)
+    ... (34 toplam)
 
   [Kredi Kartı İşlem Ücretleri]
     - Kredi Kartı İşlem Ücretleri | 150,01 TL ve üzeri anlaşmalı kurum fatura ödemeleri
