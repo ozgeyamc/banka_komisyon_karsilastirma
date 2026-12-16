@@ -159,11 +159,11 @@
     ... (14 toplam)
 
   [Yıllık Toplam Maliyet Oranı]
-    - 24 ay vadeli 20.000 TL tutarlı 0 KM Taşıt Kredisi
-    - 24 ay vadeli 20.000 TL tutarlı 2. el Taşıt Kredisi (Bankamızdan kaskolu 2. el araçlar için )
-    - 24 ay vadeli 20.000 TL tutarlı 2. el Taşıt Kredisi (Bankamızdan kaskosu olmayan 2. el araçlar için)
-    - 36 ay vadeli 30.000 TL tutarlı 0 KM Taşıt Kredisi
-    - 36 ay vadeli 30.000 TL tutarlı 2. el Taşıt Kredisi (Bankamızdan kaskolu 2. el araçlar için)
+    - 24 Ay Vadeli 20.000 TL Tutarlı 0 KM Taşıt Kredisi
+    - 24 Ay Vadeli 20.000 TL Tutarlı 2. El Taşıt Kredisi (Bankamızdan Kaskolu 2. El Araçlar İçin)
+    - 24 Ay Vadeli 20.000 TL Tutarlı 2. El Taşıt Kredisi (Bankamızdan Kaskosu Olmayan 2. El Araçlar İçin)
+    - 36 Ay Vadeli 30.000 TL Tutarlı 0 KM Taşıt Kredisi
+    - 36 Ay Vadeli 30.000 TL Tutarlı 2. El Taşıt Kredisi (Bankamızdan Kaskolu 2. El Araçlar İçin)
     ... (6 toplam)
 
   [Rehin Ücreti]
