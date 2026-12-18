@@ -635,14 +635,14 @@
     - MKK Nezdinde Adına İlk Kez Sicil Açılan Yatırımcıların Bilgilendirilmesi
 
   [BIST Bonu Orders]
-    - Ozel Bankacilik(YP)
+    - Ozel Bankacilik (YP)
     - Özel Bankacılık
     - Yatırım Merkezi
     - Yatırım Merkezi (YP)
 
   [DİBS İhalesi Katılımı]
-    - Ozel Bankacilik
-    - Ozel Bankacilik (YP)
+    - Özel Bankacilik
+    - Özel Bankacilik (YP)
     - Yatırım Merkezi
     - Yatırım Merkezi (YP)
     - Şube
